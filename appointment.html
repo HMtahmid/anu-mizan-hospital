@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Appointment | Anu Mizan Managed Care Hospital Systems</title>
+  <meta name="description" content="Request a consultation or diagnostic visit at Anu Mizan Managed Care Hospital Systems in Charsindur, Palash, Narsingdi or call +880 1904-272047." />
+  <meta name="keywords" content="Anu Mizan Managed Care Hospital Systems, Hospital in Charsindur, Hospital in Palash Narsingdi, Diagnostic Center in Palash, Healthcare Services in Charsindur, Private Hospital Narsingdi" />
+  <meta name="theme-color" content="#164E63" />
+  <link rel="canonical" href="https://hmtahmid.github.io/anu-mizan-hospital/appointment.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Anu Mizan Managed Care Hospital Systems" />
+  <meta property="og:title" content="Request Appointment | Anu Mizan Managed Care Hospital Systems" />
+  <meta property="og:description" content="Request a consultation or diagnostic visit at Anu Mizan Managed Care Hospital Systems in Charsindur, Palash, Narsingdi or call +880 1904-272047." />
+  <meta property="og:url" content="https://hmtahmid.github.io/anu-mizan-hospital/appointment.html" />
+  <meta property="og:image" content="https://hmtahmid.github.io/anu-mizan-hospital/assets/images/hospital-campus-exterior.jpg" />
+
+  <!-- Optimized Google Fonts: Plus Jakarta Sans, Inter & Hind Siliguri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Design Tokens & Production Stylesheet -->
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  
+</head>
+<body data-page="appointment">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <img src="assets/images/hospital-reception-lobby.jpg" alt="" class="page-hero__bg-img" aria-hidden="true" />
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-en="Home" data-bn="হোম">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-en="Appointment" data-bn="অ্যাপয়েন্টমেন্ট">Appointment</span>
+        </nav>
+        <h1 class="page-hero__title" data-en="Request an Appointment" data-bn="অ্যাপয়েন্টমেন্ট অনুরোধ করুন">Request an Appointment</h1>
+        <p class="page-hero__lead" data-en="Share your preferred department, date, and contact number below. Our reception desk coordinates final scheduling and confirmation." data-bn="আপনার পছন্দের বিভাগ, তারিখ ও ফোন নম্বর নিচে জমা দিন। আমাদের রিসেপশন ডেস্ক চূড়ান্ত সময়সূচি নিশ্চিত করবে।">Share your preferred department, date, and contact number below. Our reception desk coordinates final scheduling and confirmation.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="split-editorial" style="align-items:start">
+          <div class="form-card">
+            <h2 style="font-size:1.35rem;margin-bottom:0.45rem" data-en="Patient Appointment Request Form" data-bn="রোগীর অ্যাপয়েন্টমেন্ট অনুরোধ ফর্ম">Patient Appointment Request Form</h2>
+            <p class="text-sm text-muted" style="margin-bottom:1.5rem" data-en="Submitting this form prepares an appointment request. Appointments are confirmed only after reception verification. Do not include sensitive medical records here." data-bn="এই ফর্মটি পূরণ করলে একটি অ্যাপয়েন্টমেন্ট অনুরোধ তৈরি হবে। রিসেপশন থেকে নিশ্চিত হলেই সিরিয়াল চূড়ান্ত হবে।">
+              Submitting this form prepares an appointment request. Appointments are confirmed only after reception verification. Do not include sensitive medical records here.
+            </p>
+
+            <form id="appointment-form" novalidate>
+              <!-- Anti-spam honeypot field -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="apt-website">Website</label>
+                <input type="text" id="apt-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-grid form-grid--2">
+                <div class="field" data-field="patientName">
+                  <label for="apt-name"><span data-en="Patient Full Name" data-bn="রোগীর পূর্ণ নাম">Patient Full Name</span><span class="req">*</span></label>
+                  <input type="text" id="apt-name" name="patientName" class="input" required placeholder="Enter patient's full name" data-en="Enter patient's full name" data-bn="রোগীর পূর্ণ নাম লিখুন" />
+                  <span class="field__error" data-error="patientName" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="phone">
+                  <label for="apt-phone"><span data-en="Mobile Phone Number" data-bn="মোবাইল নম্বর">Mobile Phone Number</span><span class="req">*</span></label>
+                  <input type="tel" id="apt-phone" name="phone" class="input" required placeholder="01XXX-XXXXXX" data-en="01XXX-XXXXXX" data-bn="০১XXX-XXXXXX" />
+                  <span class="field__error" data-error="phone" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="department">
+                  <label for="apt-dept"><span data-en="Preferred Department" data-bn="পছন্দের বিভাগ">Preferred Department</span><span class="req">*</span></label>
+                  <select id="apt-dept" name="department" class="select" required>
+                    <option value="" data-en="Select a department" data-bn="একটি বিভাগ নির্বাচন করুন">Select a department</option>
+                    <option value="Internal Medicine" data-en="Internal Medicine" data-bn="মেডিসিন বিভাগ">Internal Medicine</option>
+                    <option value="General Surgery" data-en="General Surgery" data-bn="সার্জারি বিভাগ">General Surgery</option>
+                    <option value="Gynaecology & Obstetrics" data-en="Gynaecology &amp; Obstetrics" data-bn="গাইনি ও অবস্টেট্রিক্স">Gynaecology &amp; Obstetrics</option>
+                    <option value="Diagnostics / Radiology / USG / Lab" data-en="Diagnostics / Radiology / USG / Lab" data-bn="ডায়াগনস্টিক / এক্স-রে / ইউএসজি / ল্যাব">Diagnostics / Radiology / USG / Lab</option>
+                    <option value="Dental Unit & Checkup" data-en="Dental Unit &amp; Medical Checkup" data-bn="ডেন্টাল ইউনিট ও মেডিকেল চেকআপ">Dental Unit &amp; Medical Checkup</option>
+                    <option value="General Inquiry" data-en="General Consultation Inquiry" data-bn="সাধারণ পরামর্শ">General Consultation Inquiry</option>
+                  </select>
+                  <span class="field__error" data-error="department" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="preferredDoctor">
+                  <label for="apt-doctor" data-en="Preferred Doctor (Optional)" data-bn="পছন্দের চিকিৎসক (ঐচ্ছিক)">Preferred Doctor (Optional)</label>
+                  <input type="text" id="apt-doctor" name="preferredDoctor" class="input" placeholder="Leave blank for any available specialist" data-en="Leave blank for any available specialist" data-bn="নির্দিষ্ট চিকিৎসক না থাকলে খালি রাখুন" />
+                  <span class="field__error" data-error="preferredDoctor"></span>
+                </div>
+
+                <div class="field" data-field="preferredDate">
+                  <label for="apt-date"><span data-en="Preferred Date" data-bn="সম্ভাব্য তারিখ">Preferred Date</span><span class="req">*</span></label>
+                  <input type="date" id="apt-date" name="preferredDate" class="input" required />
+                  <span class="field__error" data-error="preferredDate" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="preferredTime">
+                  <label for="apt-time"><span data-en="Preferred Time Window" data-bn="সম্ভাব্য সময়">Preferred Time Window</span><span class="req">*</span></label>
+                  <select id="apt-time" name="preferredTime" class="select" required>
+                    <option value="" data-en="Select time window" data-bn="সময় নির্বাচন করুন">Select time window</option>
+                    <option value="Morning (9:00 AM - 12:30 PM)" data-en="Morning (9:00 AM - 12:30 PM)" data-bn="সকাল (৯:০০ - ১২:৩০)">Morning (9:00 AM - 12:30 PM)</option>
+                    <option value="Afternoon (2:30 PM - 5:30 PM)" data-en="Afternoon (2:30 PM - 5:30 PM)" data-bn="বিকেল (২:৩০ - ৫:৩০)">Afternoon (2:30 PM - 5:30 PM)</option>
+                    <option value="Evening (6:00 PM - 9:00 PM)" data-en="Evening (6:00 PM - 9:00 PM)" data-bn="সন্ধ্যা (৬:০০ - ৯:০০)">Evening (6:00 PM - 9:00 PM)</option>
+                    <option value="Flexible / First Available" data-en="Flexible / First Available" data-bn="যেকোনো সহজলভ্য সময়">Flexible / First Available</option>
+                  </select>
+                  <span class="field__error" data-error="preferredTime" role="alert"></span>
+                </div>
+
+                <div class="field field--full" data-field="message">
+                  <label for="apt-msg" data-en="Optional Note" data-bn="অতিরিক্ত মন্তব্য (ঐচ্ছিক)">Optional Note</label>
+                  <textarea id="apt-msg" name="message" class="textarea" placeholder="Brief scheduling preference (avoid sharing sensitive clinical records online)" data-en="Brief scheduling preference (avoid sharing sensitive clinical records online)" data-bn="সময় বা সিরিয়াল সংক্রান্ত সংক্ষিপ্ত নোট লিখুন"></textarea>
+                  <span class="field__error" data-error="message"></span>
+                </div>
+              </div>
+
+              <div style="margin-top:1.5rem">
+                <button type="submit" class="btn btn--primary btn--lg" style="width:100%" data-en="Submit Appointment Request" data-bn="অ্যাপয়েন্টমেন্ট অনুরোধ জমা দিন">Submit Appointment Request</button>
+              </div>
+            </form>
+
+            <div id="appointment-result" style="display:none"></div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:1.5rem">
+            <div class="photo-card">
+              <div class="photo-card__media">
+                <img src="assets/images/hospital-main-entrance.jpg" alt="Main entrance portico with wheelchair ramp at Anu Mizan Hospital" loading="lazy" />
+              </div>
+              <div class="photo-card__body">
+                <span class="photo-card__tag" data-en="Direct Phone Booking" data-bn="সরাসরি ফোনে সিরিয়াল">Direct Phone Booking</span>
+                <h3 style="font-size:1.15rem;margin-bottom:0.5rem" data-en="Need Immediate Confirmation?" data-bn="তাৎক্ষণিক সিরিয়াল নিশ্চিত করতে চান?">Need Immediate Confirmation?</h3>
+                <p style="font-size:0.9rem;margin-bottom:1.1rem" data-en="Call our 24/7 hospital reception desk directly to check today's specialist availability or diagnostic slots." data-bn="আজকের বিশেষজ্ঞ চিকিৎসকের সময়সূচি বা ডায়াগনস্টিক পরীক্ষার সিরিয়াল জানতে সরাসরি আমাদের ২৪ ঘণ্টার রিসেপশনে কল করুন।">
+                  Call our 24/7 hospital reception desk directly to check today's specialist availability or diagnostic slots.
+                </p>
+                <a href="tel:+8801904272047" class="btn btn--emergency" style="width:100%">+880 1904-272047</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size:1.05rem;margin-bottom:0.85rem" data-en="Hospital Address &amp; Hours" data-bn="ঠিকানা ও সময়সূচি">Hospital Address &amp; Hours</h3>
+              <p class="text-sm" data-en="Kawadi (Adjacent to Balia Mor), Charsindur, Pachdona–Charsindur Road, Palash, Narsingdi 1611, Bangladesh." data-bn="কাউয়াদী (বালিয়া মোড় সংলগ্ন), চরসিন্দুর, পাঁচদোনা–চরসিন্দুর সড়ক, পলাশ, নরসিংদী ১৬১১।">
+                Kawadi (Adjacent to Balia Mor), Charsindur, Pachdona–Charsindur Road, Palash, Narsingdi 1611, Bangladesh.
+              </p>
+              <p class="text-sm" style="margin-top:0.5rem;font-weight:600;color:var(--color-deep-teal)" data-en="Operating Hours: Open 24 Hours Daily" data-bn="খোলার সময়: প্রতিদিন ২৪ ঘণ্টা খোলা">
+                Operating Hours: Open 24 Hours Daily
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Modular Production Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

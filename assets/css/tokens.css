@@ -1,0 +1,78 @@
+/* ==========================================================================
+   ANU MIZAN MANAGED CARE HOSPITAL SYSTEMS
+   Design Token System — International Healthcare Visual Identity
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --color-deep-teal: #164E63;
+  --color-deep-teal-dark: #0E3747;
+  --color-deep-teal-light: #1E637D;
+  --color-medical-teal: #218C89;
+  --color-medical-teal-dark: #196F6C;
+  --color-soft-aqua: #DFF3F1;
+  --color-aqua-tint: #F1FAF9;
+
+  /* Neutrals */
+  --color-white: #FFFFFF;
+  --color-off-white: #F7FAFC;
+  --color-light-grey: #E9EFF3;
+  --color-border: #DCE6EC;
+  --color-charcoal: #263746;
+  --color-slate: #4A5C6D;
+  --color-muted-grey: #64748B;
+
+  /* Semantic */
+  --color-emergency: #B91C1C;
+  --color-emergency-dark: #991B1B;
+  --color-emergency-soft: #FEF2F2;
+  --color-emergency-border: #FECACA;
+  --color-success: #0F766E;
+  --color-success-soft: #F0FDFA;
+  --color-warning-soft: #FFFBEB;
+  --color-warning-text: #92400E;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-bn: 'Hind Siliguri', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: clamp(1.75rem, 2.8vw, 2.25rem);
+  --text-4xl: clamp(2.1rem, 4vw, 3.15rem);
+  --text-hero: clamp(2.25rem, 4.8vw, 3.65rem);
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --header-height: 78px;
+  --topbar-height: 38px;
+  --section-py: clamp(4rem, 7vw, 6.25rem);
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.125rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 3px rgba(22, 78, 99, 0.05);
+  --shadow-sm: 0 4px 16px -2px rgba(22, 78, 99, 0.06), 0 2px 6px -1px rgba(22, 78, 99, 0.03);
+  --shadow-md: 0 12px 32px -6px rgba(22, 78, 99, 0.09), 0 4px 12px -2px rgba(22, 78, 99, 0.04);
+  --shadow-lg: 0 24px 56px -12px rgba(22, 78, 99, 0.14), 0 8px 20px -4px rgba(22, 78, 99, 0.05);
+  --shadow-glow: 0 0 0 4px rgba(33, 140, 137, 0.14);
+
+  /* Motion */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 620ms;
+}
